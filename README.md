@@ -3,7 +3,7 @@
 The public contract of the **In House Apps** catalog: JSON Schemas and a validator for
 
 - an app origin (`ihapp-catalog.yaml` with `company-app.yaml`, license and tag/commit);
-- the curated index (`catalog.yaml` in [In-House-Technology/catalog](https://github.com/In-House-Technology/catalog));
+- the curated index (`catalog.yaml` in [InHouse-Technology/catalog](https://github.com/InHouse-Technology/catalog));
 - the index signature (`catalog-<sha256>.sig`, ed25519) and the key list.
 
 The InHouse cloud (ihc) applies the same rules when it installs or updates an app; this
@@ -27,13 +27,13 @@ Exit code 0 means no findings, 1 findings, 2 usage error. Findings carry stable
 ## GitHub Action
 
 ```yaml
-- uses: In-House-Technology/ihapp-tools@<commit sha>
+- uses: InHouse-Technology/ihapp-tools@<commit sha>
   with:
     mode: app          # or index
     path: .
     tag: ${{ github.ref_name }}      # app mode, on tag pushes
     commit: ${{ github.sha }}
-    org: In-House-Technology         # index mode
+    org: InHouse-Technology         # index mode
 ```
 
 Pin the action by commit SHA.
