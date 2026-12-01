@@ -15,7 +15,7 @@ apps:
   - id: inhouse/example-app
     name: Example
     summary: An example app.
-    repository: https://github.com/In-House-Technology/example-app.git
+    repository: https://github.com/InHouse-Technology/example-app.git
     license: MIT
     versions:
       - version: 1.0.1
@@ -36,7 +36,7 @@ function workdir() {
 
 test('a valid index passes offline', () => {
   const dir = workdir();
-  try { assert.equal(run('validate-index', path.join(dir, 'catalog.yaml'), '--org', 'In-House-Technology').status, 0); }
+  try { assert.equal(run('validate-index', path.join(dir, 'catalog.yaml'), '--org', 'InHouse-Technology').status, 0); }
   finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
